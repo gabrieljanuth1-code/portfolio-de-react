@@ -1,0 +1,63 @@
+/* O gato fica parado no fim da página, no canto esquerdo.
+   "position: relative" serve para o balão se posicionar em relação ao gato */
+.gato {
+  position: relative;
+  width: fit-content;
+  margin: 120px 0 0 1rem; /* espaço em cima para caber o balão */
+}
+
+.gato-imagem {
+  width: 110px;
+}
+
+/* O balão é uma imagem de fundo; as letras ficam por cima, no meio dele */
+.gato-balao {
+  position: absolute;
+  left: 90px;
+  bottom: 120px;
+  width: 190px;
+  height: 144px; /* proporção da imagem do balão */
+  margin: 0;
+  padding: 0 0 38px 8px; /* empurra as letras para dentro da parte oval */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('/imagens/balao.png') center / contain no-repeat;
+}
+
+.gato-letra {
+  height: 30px;
+  margin-right: -2px;
+}
+
+/* Letras um pouco tortas, como no nome */
+.gato-letra:nth-child(odd) {
+  rotate: -6deg;
+}
+
+.gato-letra:nth-child(even) {
+  rotate: 5deg;
+}
+
+/* No celular o gato fica menor e com espaço embaixo para o carrossel não cobrir */
+@media (max-width: 700px) {
+  .gato {
+    margin-bottom: 4rem;
+  }
+
+  .gato-imagem {
+    width: 80px;
+  }
+
+  .gato-balao {
+    left: 65px;
+    bottom: 85px;
+    width: 150px;
+    height: 114px;
+    padding-bottom: 30px;
+  }
+
+  .gato-letra {
+    height: 24px;
+  }
+}

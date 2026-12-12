@@ -1,0 +1,11 @@
+.projetos-titulo {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  margin-bottom: 2.5rem;
+}
+
+/* Um projeto embaixo do outro, com bastante espaço entre eles */
+.projetos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}

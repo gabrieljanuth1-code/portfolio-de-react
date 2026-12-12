@@ -1,0 +1,41 @@
+/* Cores e fontes usadas no site inteiro (variáveis CSS) */
+:root {
+  --tinta: #2b1e14;        /* texto: marrom bem escuro, cor de tinta antiga */
+  --creme: #f3ecdd;        /* papel dos bilhetes */
+  --pardo: #c7a682;        /* papel pardo */
+  --vermelho: #b8372b;     /* vermelho dos selos e do bobo da corte */
+  --fita-verde: rgba(191, 211, 165, 0.85);
+  --fita-rosa: rgba(214, 160, 140, 0.8);
+
+  --fonte-livro: 'Libre Caslon Text', Georgia, serif;
+  --fonte-mao: 'Caveat', cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--tinta);
+  font-family: var(--fonte-livro);
+  font-size: 1.05rem;
+  line-height: 1.7;
+
+  /* Fundo: a foto de papel amassado. "cover" estica para cobrir a tela toda
+     e "fixed" deixa o papel parado enquanto o conteúdo rola por cima. */
+  background: #c9a57c url('/imagens/fundo-papel.jpg') center / cover fixed;
+}
+
+h1,
+h2 {
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.1;
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}

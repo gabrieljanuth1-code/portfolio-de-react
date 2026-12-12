@@ -1,0 +1,10 @@
+/* A seção não tem texto, só os voadores; a altura garante espaço para eles */
+.encontro {
+  height: 640px;
+}
+
+@media (max-width: 700px) {
+  .encontro {
+    height: 380px;
+  }
+}

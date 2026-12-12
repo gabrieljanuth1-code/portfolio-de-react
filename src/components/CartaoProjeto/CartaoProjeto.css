@@ -1,0 +1,113 @@
+/* Duas colunas: o bilhete com o texto e as telas do projeto */
+.cartao {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.cartao-texto {
+  rotate: -1.5deg;
+}
+
+/* Um cartão sim, outro não, inverte os lados: telas à esquerda e texto à direita */
+.cartao:nth-child(even) {
+  grid-template-columns: 1fr 320px;
+}
+
+.cartao:nth-child(even) .cartao-texto {
+  order: 2; /* "order" muda a ordem em que o item aparece na grade */
+  rotate: 1.5deg;
+}
+
+.cartao h3 {
+  font-size: 2.6rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 0.75rem;
+}
+
+.cartao p {
+  margin: 0;
+}
+
+/* Botão do link: uma etiqueta vermelha, como um recorte colado no bilhete */
+.cartao-link {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.4rem 1rem;
+  background: var(--vermelho);
+  color: var(--creme);
+  font-family: var(--fonte-mao);
+  font-size: 1.4rem;
+  text-decoration: none;
+  rotate: -2deg;
+}
+
+/* Quando o mouse passa por cima, a etiqueta fica reta */
+.cartao-link:hover {
+  rotate: 0deg;
+}
+
+/* Selo vermelho redondo no canto do bilhete, como um carimbo */
+.cartao-selo {
+  position: absolute;
+  top: -28px;
+  right: -24px;
+  width: 92px;
+  height: 92px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  border-radius: 50%;
+  border: 3px dotted var(--creme); /* bolinhas creme imitando a borda de um carimbo */
+  background: var(--vermelho);
+  color: var(--creme);
+  font-family: var(--fonte-mao);
+  font-size: 1.35rem;
+  line-height: 1;
+  rotate: 12deg;
+}
+
+/* As telas ficam numa grade de 2 colunas */
+.cartao-telas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+/* Cada tela parece uma foto impressa: borda creme e sombra */
+.cartao-tela {
+  width: 100%;
+  border: 8px solid var(--creme);
+  box-shadow: 0 8px 18px rgba(43, 30, 20, 0.3);
+}
+
+/* As telas ficam tortas, cada uma para um lado */
+.cartao-tela:nth-child(odd) {
+  rotate: -2deg;
+}
+
+.cartao-tela:nth-child(even) {
+  rotate: 2deg;
+}
+
+/* No celular, o texto fica em cima e as telas embaixo */
+@media (max-width: 700px) {
+  .cartao,
+  .cartao:nth-child(even) {
+    grid-template-columns: 1fr;
+  }
+
+  .cartao:nth-child(even) .cartao-texto {
+    order: 0; /* no celular o texto volta para cima */
+  }
+
+  .cartao-selo {
+    right: -8px;
+    width: 76px;
+    height: 76px;
+    font-size: 1.15rem;
+  }
+}

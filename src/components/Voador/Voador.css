@@ -1,0 +1,76 @@
+/* O voador fica solto dentro da seção (position: absolute) */
+.voador {
+  position: absolute;
+  width: 280px;
+  pointer-events: none;
+  /* A transição faz o movimento: quando o "transform" muda, ele desliza em 2,5s */
+  transition: transform 2.5s ease-out;
+}
+
+/* As duas figuras apontam para o lado contrário de onde voam,
+   então espelhamos a imagem (scale -1 inverte na horizontal) */
+.voador-figura {
+  scale: -1 1;
+}
+
+/* Pombo em cima da figura (a margem negativa encosta ele na cabeça) */
+.voador-pombo {
+  width: 130px;
+  margin: 0 auto -30px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Entra pela esquerda (homem) ---------- */
+
+/* Para logo antes do meio da tela (right: 50% + 10px de folga),
+   assim a mão dele quase encosta na mão dela */
+.voador-esquerda {
+  right: calc(50% + 10px);
+  top: 120px; /* mais baixo que ela, para as mãos ficarem na mesma altura */
+  transform: translateX(-120vw); /* antes de aparecer, está fora da tela à esquerda */
+}
+
+/* O pombo do homem fica um pouco acima da cabeça, sem cobrir o rosto */
+.voador-esquerda .voador-pombo {
+  margin-bottom: 10px;
+}
+
+/* ---------- Entra pela direita (mulher) ---------- */
+
+.voador-direita {
+  left: calc(50% + 10px);
+  top: 0;
+  transform: translateX(120vw); /* começa fora da tela à direita */
+}
+
+/* Quando a seção fica visível, os voadores vão para a posição final (translateX 0) */
+.visivel .voador {
+  transform: translateX(0);
+}
+
+/* No celular tudo fica com pouco mais da metade do tamanho */
+@media (max-width: 700px) {
+  .voador {
+    width: 150px;
+  }
+
+  .voador-pombo {
+    width: 70px;
+    margin-bottom: -16px;
+  }
+
+  .voador-esquerda {
+    top: 65px;
+  }
+
+  .voador-esquerda .voador-pombo {
+    margin-bottom: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voador {
+    transition: none;
+  }
+}

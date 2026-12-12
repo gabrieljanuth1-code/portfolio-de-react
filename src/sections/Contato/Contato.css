@@ -1,0 +1,27 @@
+/* O bilhete fica à direita, deixando o lado esquerdo livre para o gato */
+.contato-bilhete {
+  width: fit-content;
+  margin-left: auto;
+  rotate: 2deg;
+}
+
+.contato-bilhete h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.contato-bilhete p {
+  margin: 0.25rem 0;
+}
+
+.contato-bilhete a {
+  color: var(--vermelho);
+  text-underline-offset: 4px;
+}
+
+/* No celular o bilhete fica no meio */
+@media (max-width: 700px) {
+  .contato-bilhete {
+    margin: 0 auto;
+  }
+}

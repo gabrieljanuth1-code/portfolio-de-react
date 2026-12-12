@@ -1,0 +1,69 @@
+/* A cena fica à esquerda da nuvem, que está no canto direito logo acima */
+.mar {
+  height: 380px;
+}
+
+/* ---------- Onda ---------- */
+
+.mar-onda {
+  position: absolute;
+  left: 0;
+  bottom: 40px;
+  width: 320px;
+  pointer-events: none;
+  /* Mesmo movimento do homem: começa fora da tela à esquerda e desliza até o lugar */
+  transform: translateX(-120vw);
+  transition: transform 2.5s ease-out;
+}
+
+.visivel .mar-onda {
+  transform: translateX(0);
+}
+
+/* ---------- Pedras e bobo ---------- */
+
+/* As pedras começam 40px depois do fim da onda, para ela não encostar nelas */
+.mar-pedras {
+  position: absolute;
+  left: 360px;
+  bottom: 40px;
+  width: 400px;
+}
+
+/* O bobo fica por cima da pedra grande, como se estivesse sentado nela */
+.mar-bobo {
+  position: absolute;
+  left: 15px;
+  bottom: 8px;
+  width: 150px;
+}
+
+/* No celular tudo fica com menos da metade do tamanho */
+@media (max-width: 700px) {
+  .mar {
+    height: 220px;
+  }
+
+  .mar-onda {
+    width: 140px;
+    bottom: 20px;
+  }
+
+  .mar-pedras {
+    left: 155px;
+    bottom: 20px;
+    width: 175px;
+  }
+
+  .mar-bobo {
+    left: 7px;
+    bottom: 4px;
+    width: 66px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mar-onda {
+    transition: none;
+  }
+}
