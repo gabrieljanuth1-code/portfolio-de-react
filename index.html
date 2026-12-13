@@ -14,7 +14,12 @@
       rel="stylesheet"
     />
   </head>
-  <body>
+  <!-- Fundo de papel amassado e estilo do texto do site inteiro (classes do Tailwind).
+       bg-fixed deixa o papel parado enquanto o conteúdo rola por cima.
+       bg-blend-multiply mistura a foto com a cor "fundo", que escurece no tema escuro. -->
+  <body
+    class="bg-fundo bg-[url(/imagens/fundo-papel.jpg)] bg-cover bg-fixed bg-center bg-blend-multiply font-livro text-[17px] leading-[1.7] text-tinta"
+  >
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

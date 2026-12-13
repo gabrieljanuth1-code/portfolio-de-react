@@ -1,28 +1,22 @@
-import Carrossel from './components/Carrossel/Carrossel'
-import Gato from './components/Gato/Gato'
-import SobreMim from './sections/SobreMim/SobreMim'
-import Mar from './sections/Mar/Mar'
-import Encontro from './sections/Encontro/Encontro'
-import Projetos from './sections/Projetos/Projetos'
-import Contato from './sections/Contato/Contato'
-import './App.css'
+import { Routes, Route } from 'react-router'
+import Layout from './components/Layout'
+import Inicio from './pages/Inicio'
+import Projetos from './pages/Projetos'
+import Repositorios from './pages/Repositorios'
+import NaoEncontrada from './pages/NaoEncontrada'
 
-// Uma página só: as seções ficam uma embaixo da outra
+// As rotas do site. Todas ficam dentro do Layout (Header + página + Footer).
+// path="*" pega qualquer endereço que não existe.
 function App() {
   return (
-    <>
-      <main className="pagina">
-        <SobreMim />
-        <Mar />
-        <Encontro />
-        <Projetos />
-        <Contato />
-      </main>
-
-      {/* O gato fica no fim da página; o carrossel fica fixo no canto da tela */}
-      <Gato />
-      <Carrossel />
-    </>
+    <Routes>
+      <Route element={<Layout />}>
+        <Route path="/" element={<Inicio />} />
+        <Route path="/projetos" element={<Projetos />} />
+        <Route path="/repositorios" element={<Repositorios />} />
+        <Route path="*" element={<NaoEncontrada />} />
+      </Route>
+    </Routes>
   )
 }
 

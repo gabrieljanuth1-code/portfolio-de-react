@@ -1,41 +1,31 @@
-/* Cores e fontes usadas no site inteiro (variáveis CSS) */
-:root {
-  --tinta: #2b1e14;        /* texto: marrom bem escuro, cor de tinta antiga */
-  --creme: #f3ecdd;        /* papel dos bilhetes */
-  --pardo: #c7a682;        /* papel pardo */
-  --vermelho: #b8372b;     /* vermelho dos selos e do bobo da corte */
-  --fita-verde: rgba(191, 211, 165, 0.85);
-  --fita-rosa: rgba(214, 160, 140, 0.8);
+/* Liga o Tailwind no projeto. Todo o resto do estilo fica nas classes do JSX. */
+@import 'tailwindcss';
 
-  --fonte-livro: 'Libre Caslon Text', Georgia, serif;
-  --fonte-mao: 'Caveat', cursive;
+/* Cores, fontes e sombra do scrapbook (tema claro).
+   O Tailwind cria classes com esses nomes: text-tinta, bg-creme, font-mao, shadow-papel... */
+@theme {
+  --color-tinta: #2b1e14; /* texto: marrom bem escuro */
+  --color-creme: #f3ecdd; /* papel dos bilhetes */
+  --color-pardo: #c7a682; /* papel pardo */
+  --color-vermelho: #b8372b; /* selos e botões */
+  --color-fita-verde: rgb(191 211 165 / 0.85);
+  --color-fita-rosa: rgb(214 160 140 / 0.8);
+  --color-fundo: #ffffff; /* misturado com a foto do papel: branco = a foto fica igual */
+
+  --font-livro: 'Libre Caslon Text', Georgia, serif;
+  --font-mao: 'Caveat', cursive;
+
+  --shadow-papel: 0 8px 18px rgb(43 30 20 / 0.25);
 }
 
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  color: var(--tinta);
-  font-family: var(--fonte-livro);
-  font-size: 1.05rem;
-  line-height: 1.7;
-
-  /* Fundo: a foto de papel amassado. "cover" estica para cobrir a tela toda
-     e "fixed" deixa o papel parado enquanto o conteúdo rola por cima. */
-  background: #c9a57c url('/imagens/fundo-papel.jpg') center / cover fixed;
-}
-
-h1,
-h2 {
-  font-weight: 400;
-  font-style: italic;
-  line-height: 1.1;
-  margin: 0;
-}
-
-img {
-  display: block;
-  max-width: 100%;
+/* Tema escuro: quando o TemaContext coloca a classe "dark" no <html>,
+   as mesmas variáveis ganham outros valores e o site inteiro troca de cor sozinho. */
+.dark {
+  --color-tinta: #f0e6d6; /* texto claro */
+  --color-creme: #2f2923; /* bilhetes escuros */
+  --color-pardo: #5a4632;
+  --color-vermelho: #d9584a; /* vermelho mais claro, para ler bem no papel escuro */
+  --color-fita-verde: rgb(92 112 76 / 0.9);
+  --color-fita-rosa: rgb(122 78 64 / 0.9);
+  --color-fundo: #4a4038; /* escurece a foto do papel */
 }

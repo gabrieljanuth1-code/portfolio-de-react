@@ -1,7 +1,8 @@
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
+// Plugins: o do React (entende JSX) e o do Tailwind (gera as classes de estilo)
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), tailwindcss()],
 })
