@@ -9,13 +9,13 @@ const links = [
   { para: '/repositorios', texto: 'Repositórios' },
 ]
 
-// Cabeçalho que aparece em todas as páginas: nome, menu e botão de tema
+// Cabeçalho que aparece em todas as páginas: "Portfólio", menu e botão de tema
 function Header() {
   const { tema, alternarTema } = useTema()
 
   return (
     <header className="mx-auto flex max-w-[1040px] flex-wrap items-center justify-between gap-4 px-6 pt-6">
-      <span className="font-mao text-3xl">Gabriel Januth</span>
+      <span className="font-mao text-3xl">Portfólio</span>
 
       <nav className="flex flex-wrap items-center gap-x-6 gap-y-2">
         {links.map((link) => (

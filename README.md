@@ -4,7 +4,6 @@ Portfólio pessoal em estilo **scrapbook** (colagem): letras recortadas de revis
 
 Feito para a matéria de **Interfaces Dinâmicas e Reativas** do curso de Engenharia de Computação da Universidade Ceuma.
 
-📁 **Repositório:** https://github.com/gabrieljanuth1-code/repositorio-de-react
 
 ## Prints
 
@@ -30,7 +29,7 @@ O que o portfólio precisa ter, e onde cada parte está:
 | **Projetos** | `/projetos` | O homem e a mulher com os pombos entrando voando, o jogo **Incolor** (Godot, 2 prêmios na Guilda Jam 2026, link para o itch.io) e o web app **Mapa Ceuma** |
 | **Repositórios** | `/repositorios` | Meus repositórios buscados ao vivo na **API pública do GitHub** |
 | Página 404 | qualquer outro | Aviso de "página não encontrada" com link para voltar |
-| Header (todas as páginas) | — | Nome, menu com as 3 páginas (`Link` do React Router) e botão de tema claro/escuro |
+| Header (todas as páginas) | — | Título "Portfólio", menu com as 3 páginas (`Link` do React Router) e botão de tema claro/escuro |
 | Footer (todas as páginas) | — | Contato (celular e e-mail) e o gatinho dizendo "miau!" |
 | Carrossel (todas as páginas) | — | Linguagens que conheço; só anda quando a rodinha do mouse gira para baixo |
 
@@ -62,7 +61,7 @@ src/
 │
 ├── components/           # peças reutilizáveis
 │   ├── Layout.jsx        # Header + <Outlet /> (a página atual) + Footer
-│   ├── Header.jsx        # nome, menu e botão de tema
+│   ├── Header.jsx        # título "Portfólio", menu e botão de tema
 │   ├── Footer.jsx        # contato e o gato
 │   ├── Botao.jsx         # componente base de botão (<button>)
 │   ├── BotaoLink.jsx     # mesmo visual do Botao, mas é um link
@@ -134,4 +133,4 @@ ESCREVA_AQUI_A_SUA_RESPOSTA
 ## Créditos
 
 - Letras recortadas, ilustrações e fotos de fundo: imagens de referência coletadas para o estilo scrapbook, usadas apenas para fins acadêmicos.
-- Fontes: [Libre Caslon Text](https://fonts.google.com/specimen/Libre+Caslon+Text) e [Caveat](https://fonts.google.com/specimen/Caveat), do Google Fonts.
+- Fontes: [Libre Caslon Text](https://fonts.google.com/specimen/Libre+Caslon+Text) e [Caveat](https://fonts.google.com/specimen/Caveat), do Google Fonts e pinterest.

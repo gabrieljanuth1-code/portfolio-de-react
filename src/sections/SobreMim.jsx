@@ -41,10 +41,10 @@ function SobreMim() {
           <Cartao corDaFita="rosa">
             <h2 className="mb-3 text-[2.2rem] leading-tight italic">Sobre mim</h2>
             <p>
-              Sou estudante de Engenharia de Computação na Universidade Ceuma,
-              esse portfólio é um projeto para a matéria de Interfaces Reativas utilizando prioritariamente React,
-              o portfólio foi inspirado em scrapbook que é um estilo que se baseia em colagens e elementos de
-              fontes diferentes pra criar esse contraste.
+              Sou aluno do 2º período de Engenharia de Computação na Universidade Ceuma, em São Luís do Maranhão,
+              gosto da ideia de constantemente aprendernder coisas novas e mutáveis, e a area de tecnologia me
+              proporciona isso diariamente conhecendo tecnologias e linguagens novas. Atualmente alem de estudar cuido da mídia da LAG(Liga Acadêmica de games)
+              da Oxygeni.
             </p>
           </Cartao>
 
@@ -52,7 +52,7 @@ function SobreMim() {
           <div className="self-start rotate-2 bg-pardo px-6 py-4 shadow-papel">
             <h2 className="font-mao text-[1.8rem] leading-tight">Agora estou estudando</h2>
             <p className="mt-1">
-              Python, lógica de programação, react, inteligência artificial, edição de vídeos e etc.
+              Python, lógica de programação, React, inteligência artificial e edição de vídeo.
             </p>
           </div>
         </div>
