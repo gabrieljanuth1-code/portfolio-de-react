@@ -128,7 +128,7 @@ O arquivo [`vercel.json`](vercel.json) já está pronto para a publicação na V
 
 **Qual a importância de separar as páginas (`pages`) dos componentes reutilizáveis (`components`) e da lógica de API (`services`) em um projeto React que está crescendo?**
 
-ESCREVA_AQUI_A_SUA_RESPOSTA
+vou fazer domingo juan se voce ver por favor nao briga cmg eu to cansado :(
 
 ## Créditos
 
