@@ -1,7 +1,6 @@
 import { Outlet } from 'react-router'
 import Header from './Header'
 import Footer from './Footer'
-import Carrossel from './Carrossel'
 
 // Layout principal: o que se repete em todas as páginas.
 // <Outlet /> é o "buraco" onde o React Router coloca a página atual.
@@ -16,9 +15,6 @@ function Layout() {
       </main>
 
       <Footer />
-
-      {/* O carrossel fica fixo no canto da tela */}
-      <Carrossel />
     </>
   )
 }

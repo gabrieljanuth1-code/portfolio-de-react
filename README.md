@@ -25,13 +25,12 @@ O que o portfólio precisa ter, e onde cada parte está:
 
 | Página / parte | Endereço | O que mostra |
 |---|---|---|
-| **Início** | `/` | Nome em letras recortadas, foto estilo polaroid, "sobre mim", o que estou estudando e a cena do mar (bobo da corte nas pedras e a onda entrando pela tela) |
+| **Início** | `/` | Nome em letras recortadas, foto estilo polaroid, "sobre mim", as habilidades que eu domino e a cena do mar (bobo da corte nas pedras e a onda entrando pela tela) |
 | **Projetos** | `/projetos` | O homem e a mulher com os pombos entrando voando, o jogo **Incolor** (Godot, 2 prêmios na Guilda Jam 2026, link para o itch.io) e o web app **Mapa Ceuma** |
 | **Repositórios** | `/repositorios` | Meus repositórios buscados ao vivo na **API pública do GitHub** |
 | Página 404 | qualquer outro | Aviso de "página não encontrada" com link para voltar |
 | Header (todas as páginas) | — | Título "Portfólio", menu com as 3 páginas (`Link` do React Router) e botão de tema claro/escuro |
 | Footer (todas as páginas) | — | Contato (celular e e-mail) e o gatinho dizendo "miau!" |
-| Carrossel (todas as páginas) | — | Linguagens que conheço; só anda quando a rodinha do mouse gira para baixo |
 
 ## Tecnologias
 
@@ -66,7 +65,7 @@ src/
 │   ├── Botao.jsx         # componente base de botão (<button>)
 │   ├── BotaoLink.jsx     # mesmo visual do Botao, mas é um link
 │   ├── Cartao.jsx        # componente base de cartão (bilhete com fita)
-│   ├── CartaoProjeto.jsx Carrossel.jsx Fita.jsx Gato.jsx NomeRecortado.jsx Voador.jsx
+│   ├── CartaoProjeto.jsx Fita.jsx Gato.jsx NomeRecortado.jsx Voador.jsx
 │
 ├── sections/             # partes grandes da página inicial
 │   ├── SobreMim.jsx  Mar.jsx  Encontro.jsx

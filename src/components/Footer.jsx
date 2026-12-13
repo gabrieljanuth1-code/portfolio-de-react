@@ -5,7 +5,7 @@ import Gato from './Gato'
 // "tel:" abre o discador no celular e "mailto:" abre o programa de e-mail.
 function Footer() {
   return (
-    <footer className="mx-auto flex max-w-[1040px] flex-col-reverse items-center gap-6 px-6 pt-16 md:flex-row md:items-end md:justify-between">
+    <footer className="mx-auto flex max-w-[1040px] flex-col-reverse items-center gap-6 px-6 pt-16 pb-6 md:flex-row md:items-end md:justify-between">
       <Gato />
 
       <Cartao corDaFita="rosa" className="mb-0 rotate-2 md:mb-24">

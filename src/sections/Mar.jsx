@@ -4,7 +4,7 @@ import useVisivel from '../hooks/useVisivel'
 // que entra deslizando pela esquerda e para perto dele.
 function Mar() {
   // limite 1 = a onda só entra quando a cena aparece inteira na tela
-  const [ref, visivel] = useVisivel(1)
+  const [ref, visivel] = useVisivel(0.75)
 
   return (
     <section ref={ref} className="relative mx-auto h-[220px] max-w-[1040px] py-16 md:h-[380px]">

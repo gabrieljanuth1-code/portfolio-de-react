@@ -1,12 +1,11 @@
 // Letras recortadas da mesma folha do nome.
-// Não tinha "!" na folha, então o último é um "i" de cabeça para baixo.
 const miau = ['m', 'i2', 'a3', 'u2', 'exclamacao']
 
 // Gatinho parado no fim da página, com um balão de fala
 function Gato() {
   return (
     // "relative" serve para o balão (absolute) se posicionar em relação ao gato
-    <div className="relative mt-[120px] mb-16 w-fit md:mb-0">
+    <div className="relative mt-[120px] w-fit">
       <img src="/imagens/gato.png" alt="" className="w-20 md:w-[110px]" />
 
       {/* O balão é uma imagem de fundo; as letras ficam no meio dele */}
